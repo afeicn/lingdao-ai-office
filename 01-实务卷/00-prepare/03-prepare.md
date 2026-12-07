@@ -11,15 +11,21 @@
 
 本章以腾讯 WorkBuddy 桌面版说明安装、登录、选择模型和发出第一条指令。产品界面、模型和账号权限会更新，实际操作应以单位批准的版本和官方文档为准。
 
+第一条指令可以照着下面这句说，方括号换成本次的安排（完整示范见本章[发出第一条指令](#发出第一条指令)）：
+
+> **使用者**
+>
+> 你想想，【什么时候】要开一次【什么会】，【多长时间】，主要【讨论什么】，帮我【排个议程】。
+
 **图3-1　第一次使用 WorkBuddy 的操作顺序**
 
 ```mermaid
-flowchart TB
+flowchart LR
     A["安装客户端"] --> B["登录账号"]
-    B --> C["新建任务，按用途选择模型"]
-    C --> D["需要材料时把文件拖进输入框"]
-    D --> E["说明任务和用途，发送指令"]
-    E --> F["阅读回答，在原对话里继续补充"]
+    B --> C["按用途选择模型"]
+    C --> D["需要时添加材料"]
+    D --> E["说明任务并发送"]
+    E --> F["阅读回答，继续补充"]
 ```
 
 ## 安装与登录
@@ -42,7 +48,14 @@ WorkBuddy 按任务复杂程度提供快速、均衡、极致三种模式。先�
 | 均衡 | 日常文稿起草、材料整理和数据分析 |
 | 极致 | 多步骤推理、复杂条件比较、需要反复验证的分析 |
 
-当前内置模型包括 Hy3、Hy4、GLM-5.3、GLM-5.3-Flash、Deepseek-V4-Flash、Deepseek-V4-Pro 和 Kimi-K3 等。模式与具体模型分别查看，模型名称、可用功能及费用以当前账号显示为准。需要识别图片时，还应确认所选模型支持图片输入。[WorkBuddy 模型配置说明](https://www.workbuddy.cn/docs/workbuddy/From-Beginner-to-Expert-Guide/Function-Description/Model)
+当前内置模型包括：
+
+- 腾讯混元 Hy3、Hy4
+- 智谱 GLM-5.3、GLM-5.3-Flash
+- Deepseek-V4-Flash、Deepseek-V4-Pro
+- 月之暗面 Kimi-K3 等
+
+模式与具体模型分别查看，模型名称、可用功能及费用以当前账号显示为准。需要识别图片时，还应确认所选模型支持图片输入。[WorkBuddy 模型配置说明](https://www.workbuddy.cn/docs/workbuddy/From-Beginner-to-Expert-Guide/Function-Description/Model)
 
 登录后没有找到模型选择入口时，可以先查看官方使用说明，核对客户端版本和当前账号可用的功能。
 
